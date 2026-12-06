@@ -17,10 +17,10 @@ export default function App() {
         <header className="hero">
           <div>
             <p className="kicker">
-              <span className="prompt">raj@delhi:~$</span> graphics programmer<span className="cursor" />
+              <span className="prompt">rajaryan@delhi:~$</span> graphics programmer<span className="cursor" />
             </p>
             <h1>
-              Hi, I'm <em>Raj</em>.
+              Hi, I'm <em>Rajaryan</em>.
             </h1>
             <p className="lede">
               I work close to the GPU: Vulkan in <a href="#open-source">Mesa</a>, <a href="#open-source">EEVEE and the
@@ -28,7 +28,7 @@ export default function App() {
               TypeScript.
             </p>
           </div>
-          <img className="avatar" src={avatar} alt="Raj Aryan" width={96} height={96} />
+          <img className="avatar" src={avatar} alt="Rajaryan" width={96} height={96} />
         </header>
 
         <section>
@@ -88,7 +88,7 @@ export default function App() {
         </section>
 
         <footer>
-          <span>© 2026 Raj Aryan</span>
+          <span>© 2026 Rajaryan</span>
           <a href={`mailto:${email}`}>{email}</a>
         </footer>
       </main>
