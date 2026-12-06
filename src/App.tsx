@@ -35,9 +35,9 @@ export default function App() {
           <h2>About</h2>
           <p>
             I contribute to EEVEE and the Viewport in <a href="https://projects.blender.org/blender/blender">Blender</a>{" "}
-            and to the Vulkan side of <a href="https://gitlab.freedesktop.org/mesa/mesa">Mesa</a>. Now and then I also
-            help out on <a href="https://unhumanengine.xyz">Unhuman Engine</a>, an open-source C++ engine for games and
-            robot simulation built on Vulkan.
+            and to the Vulkan side of <a href="https://gitlab.freedesktop.org/mesa/mesa">Mesa</a>. On the side I'm building{" "}
+            <a href="https://unhumanengine.xyz">Unhuman Engine</a>, my open-source C++ engine for games and robot simulation,
+            built on Vulkan.
           </p>
         </section>
 
