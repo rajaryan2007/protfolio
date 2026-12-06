@@ -36,7 +36,7 @@ export const socials: { name: string; href: string; icon: SimpleIcon }[] = [
 
 export interface Contribution {
   name: string;
-  area: string;
+  area?: string;
   text: string;
   href: string;
   icon: SimpleIcon;
@@ -45,7 +45,6 @@ export interface Contribution {
 export const openSource: Contribution[] = [
   {
     name: "Mesa",
-    area: "Vulkan",
     text: "Open-source graphics drivers",
     href: freedesktop,
     icon: siFreedesktopdotorg,

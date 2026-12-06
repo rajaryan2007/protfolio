@@ -23,8 +23,8 @@ export default function App() {
               Hi, I'm <em>Rajaryan</em>.
             </h1>
             <p className="lede">
-              I work close to the GPU: Vulkan in <a href="#open-source">Mesa</a>, <a href="#open-source">EEVEE and the
-              Viewport</a> in Blender, and my own engines, renderers and tools on the side. Mostly C++ and Rust, sometimes
+              I work close to the GPU: on <a href="#open-source">Mesa</a>, on <a href="#open-source">EEVEE and the
+              Viewport</a> in Blender, and on my own engines, renderers and tools. Mostly C++ and Rust, sometimes
               TypeScript.
             </p>
           </div>
@@ -35,7 +35,7 @@ export default function App() {
           <h2>About</h2>
           <p>
             I contribute to EEVEE and the Viewport in <a href="https://projects.blender.org/blender/blender">Blender</a>{" "}
-            and to the Vulkan side of <a href="https://gitlab.freedesktop.org/mesa/mesa">Mesa</a>. On the side I'm building{" "}
+            and to <a href="https://gitlab.freedesktop.org/mesa/mesa">Mesa</a>. On the side I'm building{" "}
             <a href="https://unhumanengine.xyz">Unhuman Engine</a>, my open-source C++ engine for games and robot simulation,
             built on Vulkan.
           </p>
@@ -59,7 +59,7 @@ export default function App() {
                     <strong>{item.name}</strong>
                     <small>{item.text}</small>
                   </span>
-                  <span className="meta">{item.area}</span>
+                  {item.area && <span className="meta">{item.area}</span>}
                 </a>
               </li>
             ))}
